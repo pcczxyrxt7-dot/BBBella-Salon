@@ -1,0 +1,501 @@
+body {
+    margin: 0;
+    background: #f7f0eb;
+    font-family: "Poppins", sans-serif;
+    color: #444;
+}
+
+/* HEADER */
+header {
+    display: flex;
+    justify-content: space-between;
+    padding: 25px 60px;
+    align-items: center;
+}
+
+.logo {
+    font-size: 24px;
+    font-weight: 600;
+    color: #d95acb;
+}
+
+nav ul {
+    display: flex;
+    gap: 40px;
+    list-style: none;
+}
+
+nav a {
+    text-decoration: none;
+    color: #e664d6;
+    font-weight: 500;
+    transition: 0.3s;
+}
+
+nav a.active {
+    font-weight: 600;
+}
+
+/* HERO SECTION */
+.hero {
+    display: flex;
+    align-items: center;
+    padding: 60px;
+    gap: 50px;
+}
+
+/* LEFT TEXT */
+.title {
+    font-size: 58px;
+    margin: 0;
+    color: #d95acb;
+    font-weight: 600;
+}
+
+.title span {
+    font-family: "Great Vibes", cursive;
+    font-size: 60px;
+    color: #e8b8d8;
+}
+
+.desc {
+    width: 90%;
+    margin-top: 20px;
+    line-height: 1.6;
+}
+
+/* BUTTON */
+.btn {
+    display: inline-block;
+    margin-top: 25px;
+    background: #ff4fab;
+    padding: 12px 28px;
+    color: white;
+    font-weight: 600;
+    border-radius: 5px;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    opacity: 0.8;
+}
+
+/* GALLERY */
+.gallery {
+    margin-top: 40px;
+    display: flex;
+    gap: 20px;
+}
+
+.gallery img {
+    width: 130px;
+    height: 130px;
+    object-fit: cover;
+    border: 8px solid #e8b8d8;
+    border-radius: 5px;
+}
+
+/* RIGHT SIDE IMAGE + CIRCLES */
+.image-side {
+    position: relative;
+}
+
+.circle {
+    position: absolute;
+    border-radius: 50%;
+    z-index: 1;
+}
+
+.circle1 {
+    width: 320px;
+    height: 320px;
+    background: #f0cbe4;
+    left: 40px;
+    top: 20px;
+}
+
+.circle2 {
+    width: 220px;
+    height: 220px;
+    background: #eaa1d3;
+    left: 0;
+    top: 130px;
+}
+
+.main-img {
+    width: 320px;
+    height: 320px;
+    border-radius: 50%;
+    object-fit: cover;
+    position: relative;
+    z-index: 2;
+}
+
+
+/* HEADER */
+/* .header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 25px 60px;
+} */
+
+.header .logo {
+    font-size: 24px;
+    color: #d95acb
+    ;
+    font-weight: bold;
+}
+
+.header nav a {
+    margin-left: 35px;
+    text-decoration: none;
+    font-size: 16px;
+    color: #ff71ea;
+    transition: 0.3s;
+}
+
+.header nav a:hover,
+.header nav .active {
+    color: #d66fd8;
+}
+
+/* TITLE */
+.title-section {
+    text-align: center;
+    margin-top: 10px;
+}
+
+.title-section h1 {
+    font-size: 55px;
+    font-weight: 300;
+    color: #d67dc2;
+}
+
+.title-section h1 span {
+    font-family: "Georgia", serif;
+    font-style: italic;
+    color: #e9b6e2;
+}
+
+/* CONTENT */
+.content {
+    display: flex;
+    justify-content: space-between;
+    padding: 40px 60px;
+    line-height: 1.8;
+}
+
+.content .text {
+    width: 55%;
+    font-size: 17px;
+}
+
+/* IMAGES */
+.images {
+    width: 35%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 25px;
+}
+
+.circle {
+    width: 220px;
+    height: 220px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+body {
+    margin: 0;
+    padding: 0;
+    font-family: "Helvetica", sans-serif;
+    background: #f6f0ec;
+    color: #4a4a4a;
+}
+
+/* HEADER */
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 25px 60px;
+}
+
+.header .logo {
+    font-size: 24px;
+    color: #d891e5;
+    font-weight: bold;
+}
+
+.header nav a {
+    margin-left: 35px;
+    text-decoration: none;
+    font-size: 16px;
+    color: #f3aeea;
+    transition: 0.3s;
+}
+
+.header nav a:hover,
+.header nav .active {
+    color: #d66fd8;
+}
+
+/* TITLE */
+.title-section {
+    text-align: center;
+    margin-top: 10px;
+}
+
+.title-section h1 {
+    font-size: 55px;
+    font-weight: 300;
+    color: #d67dc2;
+}
+
+.title-section h1 span {
+    font-family: "Georgia", serif;
+    font-style: italic;
+    color: #e9b6e2;
+}
+
+/* CONTENT */
+.content {
+    display: flex;
+    justify-content: space-between;
+    padding: 40px 60px;
+    line-height: 1.8;
+}
+
+.content .text {
+    width: 55%;
+    font-size: 17px;
+}
+
+.circle {
+    position: absolute;
+    border-radius: 50%;
+    z-index: -1;
+}
+
+.circle1 {
+    width: 350px;
+    height: 350px;
+    background: #f7ddee;
+    top: -40px;
+    right: -40px;
+}
+
+.circle2 {
+    width: 200px;
+    height: 200px;
+    background: #fad6e9;
+    bottom: -30px;
+    left: -20px;
+} 
+/* RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    color: #333;
+}
+
+/* SECTION EM DUAS COLUNAS */
+.content {
+    max-width: 1300px;
+    margin: 60px auto;
+    padding: 0 30px;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 80px;              /* espaço entre texto e imagens */
+}
+
+/* TEXTO À ESQUERDA */
+.content .text {
+    flex: 1;
+    font-size: 18px;
+    line-height: 1.7;
+}
+
+.content .text p {
+    margin-bottom: 18px;
+}
+
+/* IMAGENS EM COLUNA À DIREITA */
+.image-group {
+    flex: 1;
+    display: flex;
+    flex-direction: column;  /* 🔥 uma abaixo da outra */
+    align-items: center;     /* centraliza */
+    gap: 40px;               /* separação entre as imagens */
+    margin-top: -10px;       /* opcional: sobe a coluna */
+}
+
+/* TAMANHOS DAS IMAGENS */
+.circle-big {
+    width: 320px;
+    height: 320px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.circle-small {
+    width: 200px;
+    height: 200px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+/* RESPONSIVO */
+@media (max-width: 900px) {
+    .content {
+        flex-direction: column;
+        text-align: center;
+        gap: 40px;
+    }
+
+    .image-group {
+        margin-top: 0;
+    }
+}
+/* Fundo geral */
+body {
+    margin: 0;
+    background: #f7efea;
+    font-family: "Poppins", sans-serif;
+    color: #d28ab7;
+}
+
+/* MENU SUPERIOR */
+header {
+    display: flex;
+    justify-content: space-between;
+    padding: 25px 60px;
+    font-size: 18px;
+}
+
+header .logo {
+    font-size: 26px;
+    font-weight: 600;
+    color: #d75bbf;
+}
+
+header nav a {
+    margin-left: 30px;
+    color: #d28ab7;
+    text-decoration: none;
+}
+
+header nav a.active {
+    font-weight: bold;
+    color: #ff7ac8;
+}
+
+/* TÍTULO CENTRAL */
+.title-area {
+    text-align: center;
+    margin-top: 40px;
+}
+
+.title-area h1 {
+    font-size: 42px;
+    color: #d75bbf;
+    font-family: "Playfair Display", serif;
+}
+
+.title-area h1 span {
+    font-style: italic;
+    color: #caa6b9;
+}
+
+.title-area h2 {
+    margin-top: 5px;
+    font-size: 26px;
+    color: #e8a8d3;
+}
+
+/* FORMULÁRIO */
+.form-area {
+    width: 50%;
+    margin: 40px auto;
+}
+
+.form-area label {
+    display: block;
+    font-weight: bold;
+    margin-bottom: 8px;
+}
+
+.form-area input,
+.form-area textarea {
+    width: 100%;
+    border: none;
+    padding: 18px;
+    background: #e7bfd3;
+    border-radius: 30px;
+    margin-bottom: 20px;
+    font-size: 15px;
+}
+
+textarea {
+    height: 140px;
+    resize: none;
+}
+
+.btn-enviar {
+    padding: 14px 40px;
+    background: #ff7ac8;
+    border: none;
+    border-radius: 30px;
+    color: white;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+/* LATERAL ESQUERDA */
+.side-info {
+    position: absolute;
+    left: 50px;
+    top: 180px;
+    width: 220px;
+    color: black;
+    font-size: 14px;
+}
+
+.btn-social {
+    display: block;
+    margin-top: 20px;
+    background: #ff7ac8;
+    padding: 12px;
+    border-radius: 30px;
+    text-align: center;
+    color: white;
+    text-decoration: none;
+    font-weight: 600;
+}
+.mapa{
+    margin-top: 38px;
+}
+.rodape-fixo {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    background: #f7d7e5; /* tom rosa claro */
+    text-align: center;
+    padding: 10px 0;
+    font-size: 15px;
+    font-weight: 600;
+    color: #c2599f;
+    font-family: "Poppins", sans-serif;
+    box-shadow: 0 -3px 8px rgba(0, 0, 0, 0.1);
+    z-index: 999;
+}
